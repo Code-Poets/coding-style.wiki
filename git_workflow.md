@@ -24,16 +24,14 @@ git push -u origin branch_name
 8. Developer stops working on this branch.
 9. Reviewer looks over the code and add his comments over issues he finds.
 10. Developer:
-    1. Fixes each issue in separate commit using --fixup.
+    1. Fixes each issue in separate commit using --fixup with the original issue commit id. The cause of that reviewer will see only this modification in next review.
     ```
     git commit --fixup original_issue_commit_id
-    ```
-    2. Put each commit just after the commit that creates the issue, using interactive rebase.
+    ```  
+    3. Rebases master to his branch if there are any new commits on master.
     ```
     git rebase master --interactive
     ```
-    The cause of that reviewer will see only this modification in next review.
-    3. Rebases master to his branch if there are any new commits on master.
 11. Reviewers looks over fixes. Steps 9-11 are repeated until code is free of issues.
 12. One of the reviewers squashes fixing commits, rebases master and merges.
 13. Github pull request is closed, 
