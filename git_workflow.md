@@ -24,11 +24,11 @@ git push -u origin branch_name
 8. Developer stops working on this branch.
 9. Reviewer looks over the code and add his comments over issues he finds.
 10. Developer:
-    1. Fixes each issue in separate commit using --fixup with the original issue commit id. The cause of that reviewer will see only this modification in next review.
+    1. Fixes each issue in separate commit using --fixup with the original issue commit id. The cause of that is that reviewer will see only this modification in next review.
     ```
     git commit --fixup original_issue_commit_id
     ```  
-    3. Rebases master to his branch if there are any new commits on master.
+    2. Rebases master to his branch if there are any new commits on master.
     ```
     git rebase master --interactive
     ```
