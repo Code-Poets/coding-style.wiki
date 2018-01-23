@@ -33,6 +33,10 @@ git push -u origin branch_name
     git rebase master --interactive
     ```
 11. Reviewers looks over fixes. Steps 9-11 are repeated until code is free of issues.
-12. One of the reviewers squashes fixing commits, rebases master and merges.
+12. One of the reviewers squashes fixing commits, rebases master and merges. Assuming that he have the latest master, merge is done using:
+    ```
+    git checkout master
+    git merge --no-ff branch_name
+    ```
 13. Github pull request is closed, 
 14. Developer marks Pivotal task as Finished and adds Github pull request link to Pivotal task in comment.
