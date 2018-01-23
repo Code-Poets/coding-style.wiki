@@ -1,3 +1,5 @@
+## Git workflow
+
 1. New issue arise (ie. Pivotal task is created). 
 2. Developer creates new branch from latest master branch.
 ```
@@ -40,3 +42,13 @@ git push -u origin branch_name
     ```
 13. Github pull request is closed, 
 14. Developer marks Pivotal task as Finished and adds Github pull request link to Pivotal task in comment.
+
+## Checklista code review
+- Wszystkie testy powinny przechodzić.
+- Linter nie powinien zgłaszać warningów.
+- Migracje powinny przechodzić poprawnie, zarówno na czystej bazie jak i bazie z danymi.
+- Migracje powinny być zsynchronizowane z kodem.
+    `manage.py makemigrations` nie powinno wykrywać żadnych nowych zmian.
+- Zależności w `requirements.txt` powinny być zsynchronizowane z `requirements.lock`.
+    Wynik odpalenia `pip freeze > requirements.txt` na czystym virtualenvie powinien być identyczny przed i po `pip install -r requirements.lock`.
+- Nowy kod nie powinien obniżać znacząco procentowego pokrycia kodu testami.
