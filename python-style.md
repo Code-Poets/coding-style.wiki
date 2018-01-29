@@ -192,6 +192,35 @@ W przypadkach, które nie są sprecyzowane poniżej stosujemy się do [PEP8](htt
     - &#65794; `key, value = get_pair()`
     - &#65794; `return key, value`
 
+- W definicjach funkcji przekraczających 120 znaków łamiemy linię tak aby każda zawierała jeden argument, w równym odstępie umieszczamy określenie typu oraz wartość domyślną.
+    - &#128504; ```def store_message_and_message_status(
+    golem_message_type: int, 
+    task_id             str, 
+    raw_golem_message:  bytes, 
+    status                   = None, 
+    delivered:          bool = False
+):```
+    - &#65794; ```def store_message_and_message_status(golem_message_type: int, task_id, raw_golem_message: bytes, status = None, delivered: bool = False):`
+    - &#65794; ```def store_message_and_message_status(
+    golem_message_type: int, task_id: str, 
+    raw_golem_message:  bytes, 
+    status                    = None, 
+    delivered:         bool   = False
+):```
+    - &#65794; ```def store_message_and_message_status(
+    golem_message_type: int, 
+    task_id: str, 
+    raw_golem_message: bytes, 
+    status                    = None, 
+    delivered:         bool = False
+):```
+
+    - &#65794; ```def store_message_and_message_status(
+    golem_message_type: int, task_id, 
+    raw_golem_message: bytes, 
+    status                    = None, 
+    delivered:         bool = False
+):```
 
 ### Zasady pisania poprawnego kodu
 
