@@ -72,21 +72,20 @@ W przypadkach, które nie są sprecyzowane poniżej stosujemy się do [PEP8](htt
             'key2': 'value2'
         }
         ```
-- Kod dla czytelności wyrównujemy tak aby podobne elementy się pokrywały.
-    Ułatwia to zauważenie drobnych różnic oraz kopiowanie całych bloków kodu.
-    - &#65794;
+- Kodu **nie** wyrównujemy tak aby podobne elementy się pokrywały.
+    - &#128504;
         ``` python
         force_task_to_compute_message = Message.objects.filter(task_id = message.task_to_compute.compute_task_def['task_id'], type = message.ForceReportComputedTask.TYPE)
         previous_ack_message = Message.objects.filter(task_id = messae.task_to_compute.compute_task_def[id'], type = message.AckReportComputedTask.TYPE)
         reject_message - Message.objects.filter(task_id = message.task_to_compute.compute_task_def['task_id], type = message.RejectReportComputedTask.TYPE)
         ```
-    - &#128504;
+    - &#65794;
         ``` python
         force_task_to_compute_message = Message.objects.filter(task_id = message.task_to_compute.compute_task_def['task_id'], type = message.ForceReportComputedTask.TYPE)
         previous_ack_message          = Message.objects.filter(task_id =  messae.task_to_compute.compute_task_def[id'],       type = message.AckReportComputedTask.TYPE)
         reject_message                - Message.objects.filter(task_id = message.task_to_compute.compute_task_def['task_id'], type = message.RejectReportComputedTask.TYPE)
         ```
-    - &#65794;
+    - &#128504;
         ``` python
         @unique
         class State(Enum):
@@ -96,7 +95,7 @@ W przypadkach, które nie są sprecyzowane poniżej stosujemy się do [PEP8](htt
             ERROR = 'E'
             INTERRUPTED_BY_USER = 'U'
         ```
-    - &#128504;
+    - &#65794;
         ``` python
         @unique
         class State(Enum):
@@ -110,7 +109,7 @@ W przypadkach, które nie są sprecyzowane poniżej stosujemy się do [PEP8](htt
     - &#128504;
         ``` python
         User.objects.filter(
-            name   = "John",
+            name = "John",
             active = False,
         )
         ```
@@ -121,7 +120,7 @@ W przypadkach, które nie są sprecyzowane poniżej stosujemy się do [PEP8](htt
                 Case(
                     When(
                         token__operation = "A",
-                        then             = F("token__id"),
+                        then = F("token__id"),
                     )
                 ),
                 distinct = True,
@@ -136,34 +135,34 @@ W przypadkach, które nie są sprecyzowane poniżej stosujemy się do [PEP8](htt
     - &#65794;
         ``` python
         User.objects.filter(
-            name   = "John",
+            name = "John",
             active = False,
             )
         ```
     - &#65794;
         ``` python
         User.objects.filter(
-            name   = "John",
+            name = "John",
             active = False)
         ```
     - &#65794;
         ``` python
-        User.objects.filter(name   = "John",
+        User.objects.filter(name = "John",
                             active = False)
         ```
-- Zachowujemy spacje wokół operatora `=` przy nazwanych argumentach.
-    - &#128504; `def send_message(code = 0, default_message = None)`
-    - &#128504; `response = send_message(code = 200, default_message = "Success")`
-    - &#128504;
+- **Nie** dodajemy spacji wokół operatora `=` przy nazwanych argumentach.
+    - &#65794; `def send_message(code = 0, default_message = None)`
+    - &#65794; `response = send_message(code = 200, default_message = "Success")`
+    - &#65794;
         ``` python
         response = send_message(
             code            = 200,
             default_message = "Success",
         )
         ```
-    - &#65794; `def send_message(code=0, default_message=None)`
-    - &#65794; `response=send_message(code=200, default_message="Success")`
-    - &#65794;
+    - &#128504; `def send_message(code=0, default_message=None)`
+    - &#128504; `response=send_message(code=200, default_message="Success")`
+    - &#128504;
         ``` python
         response=send_message(
             code=200,
@@ -192,15 +191,15 @@ W przypadkach, które nie są sprecyzowane poniżej stosujemy się do [PEP8](htt
     - &#65794; `key, value = get_pair()`
     - &#65794; `return key, value`
 
-- W definicjach funkcji przekraczających 120 znaków łamiemy linię tak aby każda zawierała jeden argument, w równym odstępie umieszczamy określenie typu oraz wartość domyślną.
+- W definicjach funkcji przekraczających 120 znaków łamiemy linię tak aby każda zawierała jeden argument:
     - &#128504; 
         ``` python
         def store_message_and_message_status(
             golem_message_type: int, 
-            task_id             str, 
-            raw_golem_message:  bytes, 
-            status                   = None, 
-            delivered:          bool = False
+            task_id str, 
+            raw_golem_message: bytes, 
+            status = None, 
+            delivered: bool = False
         ):
         ```
     - &#65794; 
@@ -222,8 +221,8 @@ W przypadkach, które nie są sprecyzowane poniżej stosujemy się do [PEP8](htt
             golem_message_type: int, 
             task_id: str, 
             raw_golem_message: bytes, 
-            status                    = None, 
-            delivered:         bool = False
+            status   = None, 
+            delivered: bool = False
         ):
         ```
     - &#65794; 
