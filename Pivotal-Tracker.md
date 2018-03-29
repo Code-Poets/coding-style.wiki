@@ -5,7 +5,7 @@
 * **Release** - story określające konkretną wersję softu lub konkretny milestone oraz jego deadline.
 
 ## Taski
-Stories mogą posiadać bardziej wyspecyfikowane zadania, których wykonanie zbliża nas do ukończenia danego story. Te zadania nazywamy taskami i widnieją one na liście "tasks" w szczegółach danego story. Najcześciej taski są odniesieniami do konkretnych issues na githubie. Task uznajemy za zakończony i oznaczamy ptaszkiem w momencie, kiedy pull request jego dotyczący zostanie zamknięty.
+Stories mogą posiadać bardziej wyspecyfikowane zadania, których wykonanie zbliża nas do ukończenia danego story. Te zadania nazywamy taskami i widnieją one na liście "tasks" w szczegółach story. Najcześciej taski są odniesieniami do konkretnych issues na githubie. Task uznajemy za zakończony i oznaczamy ptaszkiem w momencie, kiedy pull request jego dotyczący zostanie zamknięty.
 
 ## Cykl życia stories
 * Feature: unstarted -> started -> finished -> delivered -> accepted
