@@ -1,4 +1,3 @@
-# Pivotal tracker
 ## Typy stories
 * **Feature** - wykonanie tego zadania polega na zaprojektowaniu, zaimplementowaniu, przetestowaniu oraz zintegrowaniu funkcjonalności dostarczającej nową wartość biznesową.
 * **Bug** - story posiadające kroki do reprodukcji buga, jego rezultat oraz rezultat oczekiwany (gdyby bug nie istniał). Cykl życia podobny jak dla feature'a, z tą różnicą, że nie dodajemy nowej wartości biznesowej, a przywracamy już istniejącą.
