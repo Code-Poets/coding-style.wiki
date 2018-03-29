@@ -15,11 +15,11 @@ Stories mogą posiadać bardziej wyspecyfikowane zadania, których wykonanie zbl
 
 
 ## Stany stories
-* **Unstarted** - story nie zostało zaczęte
-* **Started** - story jest w trakcie realizacji (**Developer**)
-* **Finished** - wszystkie taski do tego story zostały ukończone - pull requesty zamknięte (**Developer**)
-* **Delivered** - kryteria akceptacji sprawdzone przez testera (**Tester**), w przypadku braku testera w zespole stan ten jest jednoznaczny ze stanem finished (**Developer**)
-* **Accepted** - wartość biznesowa zostaje potwierdzona (**Product Owner**)
+* **Unstarted** - story nie zostało zaczęte.
+* **Started** - story jest w trakcie realizacji (**Developer**).
+* **Finished** - wszystkie taski do tego story zostały ukończone - pull requesty zamknięte (**Developer**).
+* **Delivered** - kryteria akceptacji sprawdzone przez testera (**Tester**), w przypadku braku testera w zespole stan ten jest jednoznaczny ze stanem finished (**Developer**).
+* **Accepted** - wartość biznesowa zostaje potwierdzona (**Product Owner**).
 
 W nawiasie podana jest osoba, która jest odpowiedzialna za ustawienie danego stanu.
 
@@ -36,9 +36,8 @@ Aby ułatwić estymację danego story, możemy sobie zadać 3 pytania:
 Następnie liczymy ile razy odpowiedzieliśmy "nie" i do tej potęgi podnosimy liczbę 2. Otrzymany wynik to liczba story pointów danego feature'a.
 
 Prykłady:
-1. Wylogowanie użytkownika: wiemy dobrze co zrobić, wiemy jak to zrobić oraz zadanie jest małe - ilość odpowiedzi "nie" to 0, 2^0 = 1.
-2. Implementacja paska pokazującego siłę hasła podczas tworzenia nowego konta oraz zmiany hasła: wiemy co zrobić, wiemy jak, ale zadanie nie jest małe, ponieważ policzenie entropii danego hasła jest trudne ze względu na skomplikowane kryteria, pasek musi zostać odpowiednio zaprojektowany graficznie oraz umieszczony w różnych miejscach. Ilość odpowiedzi "nie" to 1, 2^1 = 2.
-3. Użycie technologii intel SGX w celu dokonania podpisu cyfrowego: wiemy co zrobić, nie wiemy jak, ponieważ nie znamy bibliotek oraz możliwości technologii, zadanie nie wygląda na małe, ponieważ być może nie będziemy mogli skorzystać z gotowych rozwiązań. Ilość odpowiedzi "nie" to 2. 2^2 = 4.
+1. Wylogowanie użytkownika: wiemy dobrze co zrobić, wiemy jak to zrobić oraz zadanie jest małe - liczba odpowiedzi "nie" to 0, czyli estymacja wynosi 2^0 = 1.
+2. Implementacja paska pokazującego siłę hasła podczas tworzenia nowego konta oraz zmiany hasła: wiemy co zrobić, wiemy jak, ale zadanie nie jest małe, ponieważ policzenie entropii danego hasła jest trudne ze względu na skomplikowane kryteria, pasek musi zostać odpowiednio zaprojektowany graficznie oraz umieszczony w różnych miejscach. Liczba odpowiedzi "nie" to 1, estymacja jest równa 2^1 = 2.
+3. Użycie technologii intel SGX w celu dokonania podpisu cyfrowego: wiemy co zrobić, nie wiemy jak, ponieważ nie znamy bibliotek oraz możliwości technologii, zadanie nie wygląda na małe, ponieważ być może nie będziemy mogli skorzystać z gotowych rozwiązań. Liczba odpowiedzi "nie" to 2, estymacja: 2^2 = 4.
 
-Dodatkowo 0 oznacza, że mamy coś praktycznie za darmo (np. wbudowane w framework) i nie musi przechodzić całego procesu dodawania danego feature'a, natomiast stories estymowane jako 8 powinny być raczej rozbite na mniejsze stories, które będą ponownie estymowane.
-
+Dodatkowo 0 oznacza, że mamy coś praktycznie za darmo (np. wbudowane w framework) i nie musi przechodzić całego procesu dodawania danego feature'a, natomiast stories estymowane jako 8 powinny być raczej rozbite na mniejsze stories, które będą ponownie estymowane. Generalnie powinniśmy w miarę możliwości dążyć do rozpisania zadań na dużo łatwych do wykonania stories. Dzięki temu śledzenie postępu jest łatwiejsze, nowe zmiany integrowane są częściej, a sam proces ich integracji jest prostszy.
