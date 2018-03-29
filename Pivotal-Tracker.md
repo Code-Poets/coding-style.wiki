@@ -13,12 +13,14 @@ Stories mogą posiadać bardziej wyspecyfikowane zadania, których wykonanie zbl
 * Chore: unstarted -> started -> accepted
 * Release: unstarted -> accepted
 
-## Stany stories (w nawiasie wpisana osoba, która powinna ustawić dany stan)
+## Stany stories
 * **Unstarted** - story nie zostało zaczęte
 * **Started** - story jest w trakcie realizacji (**Developer**)
 * **Finished** - wszystkie taski do tego story zostały ukończone - pull requesty zamknięte (**Developer**)
 * **Delivered** - kryteria akceptacji sprawdzone przez testera (**Tester**), w przypadku braku testera w zespole stan ten jest jednoznaczny ze stanem finished (**Developer**)
 * **Accepted** - wartość biznesowa zostaje potwierdzona (**Product Owner**)
+
+W nawiasie wpisana osoba, która powinna ustawić dany stan.
 
 ## Estymacje
 Zadania typu feature estymujemy w story pointach. Dozwolone wartości to 0 oraz potęgi dwójki: 1, 2, 4, 8. Punkty określają nie tyle czas potrzebny na wykonanie zadania, co raczej jego trudność. Wynika to z faktu, że ludziom dużo łatwiej szacować skomplikowanie zadania od czasu potrzebnego na jego wykonanie, a przy odpowiedniej ilości danych statystycznych punkty można skonwertować na czas, co pozwala oszacować prędkość całego zespołu. Inne typy stories ze względu na to, że nie dostarczają wartości biznesowej, nie otrzymują także story pointów. Ma to na celu odpowiednie ukierunkowanie pracy zespołu na wartości biznesowe. Wysiłek konieczny na wykonanie innych stories jest po prostu "wliczony w koszt" wykonania feature'ów.
