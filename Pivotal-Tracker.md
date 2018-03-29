@@ -34,5 +34,7 @@ Następnie liczymy ile razy odpowiedzieliśmy "nie" i do tej potęgi podnosimy l
 Prykłady:
 1. Wylogowanie użytkownika: wiemy dobrze co zrobić, wiemy jak to zrobić oraz zadanie jest małe - ilość odpowiedzi "nie" to 0, 2^0 = 1.
 2. Implementacja paska pokazującego siłę hasła podczas tworzenia nowego konta oraz zmiany hasła: wiemy co zrobić, wiemy jak, ale zadanie nie jest małe, ponieważ policzenie entropii danego hasła jest trudne ze względu na skomplikowane kryteria, pasek musi zostać odpowiednio zaprojektowany graficznie oraz umieszczony w różnych miejscach. Ilość odpowiedzi "nie" to 1, 2^1 = 2.
-3. Użycie technologii intel SGX w celu dokonania podpisu cyfrowego: wiemy co zrobić, nie wiemy jak, ponieważ nie znamy bibliotek oraz możliwości technologii, zadanie nie wygląda na małe, ponieważ być może nie będziemy mogli skorzystać z gotowych rozwiązań. Ilość odpowiedzi "nie" to 2. 2^2 - 4.
+3. Użycie technologii intel SGX w celu dokonania podpisu cyfrowego: wiemy co zrobić, nie wiemy jak, ponieważ nie znamy bibliotek oraz możliwości technologii, zadanie nie wygląda na małe, ponieważ być może nie będziemy mogli skorzystać z gotowych rozwiązań. Ilość odpowiedzi "nie" to 2. 2^2 = 4.
+
+Dodatkowo 0 oznacza, że mamy coś praktycznie za darmo (np. wbudowane w framework) i nie musi przechodzić całego procesu dodawania danego feature'a, natomiast stories estymowane jako 8 powinny być raczej rozbite na mniejsze stories, które będą ponownie estymowane.
 
