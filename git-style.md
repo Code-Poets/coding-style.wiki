@@ -1,12 +1,11 @@
 ## Zasady dotyczące commitowania kodu za pomocą Gita
 
-### Ogólne
+### Commity
 
 - Pierwsza linijka opisu commitu jest jego krótkim podsumowaniem.
     Druga powinna być pusta.
     Kolejne zawierają dokładniejsze wyjaśnienia, wymieniane od myślników.
 - Posumowanie commitu powinno być w trybie rozkazującym.
-- W nazwach gałęzi używamy myślników (`-`), a nie podkreśleń (`_`).
 - Każdy commit powinien być zamkniętą całością.
     Kod powinien być składniowo poprawny, przechodzić testy, nie powodować nowych warningów, zawierać niezbędne migracje, itp.
 - Nigdy nie commitujemy do repozytorium:
@@ -16,6 +15,9 @@
     - Danych produkcyjnych lub dużych zestawów danych testowych.
     - Backupów.
     - Cache'u systemu operacyjnego lub edytora (pliki typu `.swp`, `Thumbs.db`, `.DS_Store`)
+
+### Gałęzie
+- W nazwach gałęzi używamy myślników (`-`), a nie podkreśleń (`_`).
 
 ### Django
 
