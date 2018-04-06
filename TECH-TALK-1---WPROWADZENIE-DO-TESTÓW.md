@@ -15,8 +15,8 @@ Testy zapewniają nam, m. in.:
 
 2) **Testy komponentowe** (ang. _component unit tests_)(w Pythonie ciężko o dobry przykład)
 3) **Testy kontraktowe** (ang. _contract tests_), np. pact 
- **WIĘCEJ**: [Pact](https://docs.pact.io/)
-      [Consumer Driven Contracts](https://docs.pact.io/)
+ **WIĘCEJ**: [Pact](https://docs.pact.io/), 
+      [Consumer Driven Contracts](https://martinfowler.com/articles/consumerDrivenContracts.html)
 
 4) **Testy integracyjne** (ang. _integration tests_) - u nas: wiekszość (django testy z odpaleniem DB i stawianiem lokalnie serwera)
 5)  **Testy systemowe**- (ang. _End To End Test_ lub _E2E tests_) u nas: kilka testow do odpalania na klastrze (api-integration*.py)
