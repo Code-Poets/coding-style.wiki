@@ -37,7 +37,7 @@ Powinny mieć właściwości _FIRST_
 * **Self-validating** - samosprawdzające: nie potrzeba eksperta z domeną wiedzą, żeby określić czy test przeszedł czy nie; dają jednoznaczną odpowiedź - _tak/nie_
 * **Timely** - o czasie: są dostępne (mogą być użyte do sprawdzenia kodu) wystarczająco wcześnie (w idealnym świecie - przed powstaniem kodu produkcyjnego)
 
-**WIĘCEJ**: [FIRST - właściwości Unit Testów](http://agileinaflash.blogspot.com/2009/02/first.html)
+**WIĘCEJ**: [FIRST - właściwości testów jednostkowych](http://agileinaflash.blogspot.com/2009/02/first.html)
 
 
 ## DEMO
