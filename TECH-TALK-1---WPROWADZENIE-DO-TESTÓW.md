@@ -1,6 +1,8 @@
 ## PO CO W OGÓLE TESTY?
 "_Mój kod działa, sprawdziłem ręcznie_" - Anonimowy Programista
 
+![źródło: https://android.jlelse.eu/basics-of-unit-testing-affdd2273310](https://cdn-images-1.medium.com/max/1600/1*mpofs4MkBpXuRZDpeXCcIA.png)
+
 Testy zapewniają nam, m. in.:
 * powtarzalność wyników (podczas ręcznego wykonywania testu, człowiek może łatwo popełnić błąd)
 * oszczędność czasu - raz napisane testy będą służyć wciąż i wciąż
