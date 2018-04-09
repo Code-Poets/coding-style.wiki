@@ -55,6 +55,12 @@ Co zyskujemy preferując testy jednostkowe (nad testy integracyjne) do testowani
 * łatwiejszy przygotowanie (_setup_)
 * dokładność (w przypadku nieprzechodzia testu łatwiej zidentyfikować przyczynę - błąd w kodzie)
 
+
+## WNIOSKI
+Piszmy test jednostkowe! :)
+
+![źródło: https://ardalis.com](https://ardalis.com/wp-content/files/media/image/Windows-Live-Writer/b42b44dd7c37_12B1D/image_10.png)
+
 -----------------------------------
 ## ZADANIE "DOMOWE":
 
