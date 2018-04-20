@@ -1,4 +1,6 @@
 ## TDD - Test Driven Development
+### TDD - co to jest?
+![TDD w obrazku (źródło: http://geekandpoke.typepad.com/)](http://geekandpoke.typepad.com/.a/6a00d8341d3df553ef017c31e8a7d0970b-800wi)
 Technika wytwarzania oprogramowania, gdzie przed napisaniem kodu produkcyjnego, tworzymy testy.
 
 ### Dlaczego warto zacząć od testów?
