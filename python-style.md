@@ -34,8 +34,9 @@ W przypadkach, które nie są sprecyzowane poniżej stosujemy się do [PEP8](htt
 - Nie stosujemy skrótów w nazwach.
 - Jednoliterowe nazwy zmiennych dopuszczalne są jedynie w jednolinijkowych pętlach.
 - Unikamy używania ponownie tej samej zmiennej do przechowywania innych danych.
-- Nazewnictwo metod w testach: `test_<co jest testowane>_should_<oczekiwany efekt>()`.
-    - &#128504; `test_send_view_should_accept_a_valid_message_and_respond_with_http_200()`
+- Nazewnictwo metod w testach: `test_that_<co jest testowane>_should_<oczekiwany efekt>()`.
+    - &#128504; `test_that_send_view_should_accept_a_valid_message_and_respond_with_http_200()`
+    - &#65794; `test_send_view_should_accept_a_valid_message_and_respond_with_http_200()`
     - &#65794; `test_send_view_accept_a_valid_message_and_respond_with_http_200()`
     - &#65794; `test_send_view()`
 - Nazwa zmiennej powinna być rzeczownikiem.
