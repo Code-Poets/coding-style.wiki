@@ -7,6 +7,7 @@
 |------------------------------------------------------------------------------------------------------------------------|---------------------------|-------------------|------------|----------------|
 | Mockowanie część druga                                                                                                 | Piotrek Dybowski          | Piotrek Dybowski  |            |
 | BlockChain / BitCoin                                                                                                   | Piotrek Dybowski          | Jakub Czachura    |            |
+| Ethereum / Smart Contract                                                                                                   | Karol Beker              |                   |            |
 | Typowanie statyczne w Pythonie                                                                                         | Piotrek Dybowski          |                   |            | KŚ
 | Architektura Concenta                                                                                                  | Paweł Kisielewicz         |                   |            |
 | Architektura Chematiki                                                                                                 | Kamil Śliwak              |                   |            |
