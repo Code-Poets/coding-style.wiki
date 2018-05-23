@@ -6,3 +6,4 @@
 * Mockowanie część druga (od: Piotrek Dybowski, poprowadzi: Piotrek Dybowski)
 * BlockChain / BitCoin (od: Piotrek Dybowski, poprowadzi: ?)
 * Typowanie statyczne w Pythonie - myPy (od: Piotrek Dybowski, poprowadzi: ?)
+* Architektura Concenta (od: Paweł Kisielewicz, poprowadzi: ?)
