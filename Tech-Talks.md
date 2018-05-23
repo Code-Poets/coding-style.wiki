@@ -3,7 +3,9 @@
 * [TECH TALK 3 MOCKOWANIE](TECH-TALK-3---MOCKOWANIE)
 
 ## Propozycje tematów
-* Mockowanie część druga (od: Piotrek Dybowski, poprowadzi: Piotrek Dybowski)
-* BlockChain / BitCoin (od: Piotrek Dybowski, poprowadzi: Jakub Czachura)
-* Typowanie statyczne w Pythonie - myPy (od: Piotrek Dybowski, poprowadzi: ?)
-* Architektura Concenta (od: Paweł Kisielewicz, poprowadzi: ?)
+| Temat                                                                                                                  | od                        | poprowadzi        |
+|------------------------------------------------------------------------------------------------------------------------|---------------------------|-------------------|
+| Mockowanie część druga                                                                                                 | Piotrek Dybowski          | Piotrek Dybowski
+| BlockChain / BitCoin                                                                                                   | Piotrek Dybowski          | Jakub Czachura
+| Typowanie statyczne w Pythonie                                                                                         | Piotrek Dybowski          |
+| Architektura Concenta                                                                                                  | Paweł Kisielewicz         |
