@@ -17,3 +17,4 @@
 | Design by Contract i asercje                                                                                           | Kamil Śliwak              | Kamil Śliwak
 | Miktotranzakcje na blockchainie: Bitcoin Lightning Network, Raiden, Plasma i pomysły na batch transactions w Golemie   | Kamil Śliwak              | Kamil Śliwak
 | Nieliniowe alternatywy dla blockchainów: tangle (Iota) i block-lattice (Rai blocks/Nano)                               | Kamil Śliwak              | Kamil Śliwak
+| Django: wprowadzenie| Karol Beker              |
