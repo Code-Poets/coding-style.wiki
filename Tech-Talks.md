@@ -7,7 +7,7 @@
 |------------------------------------------------------------------------------------------------------------------------|---------------------------|-------------------|------------|----------------|
 | Mockowanie część druga                                                                                                 | Piotrek Dybowski          | Piotrek Dybowski  |            |
 | BlockChain / BitCoin                                                                                                   | Piotrek Dybowski          | Jakub Czachura    |            |
-| Typowanie statyczne w Pythonie                                                                                         | Piotrek Dybowski          |                   |            |
+| Typowanie statyczne w Pythonie                                                                                         | Piotrek Dybowski          |                   |            | KŚ
 | Architektura Concenta                                                                                                  | Paweł Kisielewicz         |                   |            |
 | Architektura Chematiki                                                                                                 | Kamil Śliwak              |                   |            |
 | Docker: wprowadzenie                                                                                                   | Kamil Śliwak              |                   |            |
