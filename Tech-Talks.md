@@ -9,6 +9,8 @@
 | BlockChain / BitCoin                                                                                                   | Piotrek Dybowski          | Jakub Czachura
 | Typowanie statyczne w Pythonie                                                                                         | Piotrek Dybowski          |
 | Architektura Concenta                                                                                                  | Paweł Kisielewicz         |
+| Architektura Chematiki                                                                                                 | Kamil Śliwak              |
+| Docker: wprowadzenie                                                                                                   | Kamil Śliwak              |
 | Kontener: proces czy maszyna wirtualna?                                                                                | Kamil Śliwak              | Kamil Śliwak
 | Części składowe Kubernetes: nodes, services, deployments                                                               | Kamil Śliwak              | Kamil Śliwak
 | Powtarzalny deployment za pomocą Ansible                                                                               | Kamil Śliwak              | Kamil Śliwak
