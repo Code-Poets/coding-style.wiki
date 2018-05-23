@@ -9,3 +9,9 @@
 | BlockChain / BitCoin                                                                                                   | Piotrek Dybowski          | Jakub Czachura
 | Typowanie statyczne w Pythonie                                                                                         | Piotrek Dybowski          |
 | Architektura Concenta                                                                                                  | Paweł Kisielewicz         |
+| Kontener: proces czy maszyna wirtualna?                                                                                | Kamil Śliwak              | Kamil Śliwak
+| Części składowe Kubernetes: nodes, services, deployments                                                               | Kamil Śliwak              | Kamil Śliwak
+| Powtarzalny deployment za pomocą Ansible                                                                               | Kamil Śliwak              | Kamil Śliwak
+| Design by Contract i asercje                                                                                           | Kamil Śliwak              | Kamil Śliwak
+| Miktotransakcje na blockchainie: Bitcoin Lightning Network, Raiden, Plasma i pomysły na batch transactions w Golemie   | Kamil Śliwak              | Kamil Śliwak
+| Nieliniowe alternatywy dla blockchainów: tangle (Iota) i block-lattice (Rai blocks/Nano)                               | Kamil Śliwak              | Kamil Śliwak
