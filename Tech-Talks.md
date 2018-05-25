@@ -10,6 +10,7 @@
 | Ethereum / Smart Contract                                                                                              | Karol Beker               |                   |            |
 | Typowanie statyczne w Pythonie                                                                                         | Piotrek Dybowski          |                   |            | KŚ
 | Architektura Concenta                                                                                                  | Paweł Kisielewicz         |                   |            |
+| Writing error handling code properly                                                                                   | Kamil Śliwak              | Kamil Śliwak      |            |
 | Architektura Chematiki                                                                                                 | Kamil Śliwak              |                   |            |
 | Docker: wprowadzenie                                                                                                   | Kamil Śliwak              |                   |            |
 | Kontener: proces czy maszyna wirtualna?                                                                                | Kamil Śliwak              | Kamil Śliwak      |            |
