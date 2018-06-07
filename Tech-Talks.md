@@ -11,8 +11,8 @@
 | Typowanie statyczne w Pythonie                                                                                         | Piotrek Dybowski          |                   |            | KŚ
 | Architektura Concenta                                                                                                  | Paweł Kisielewicz         |                   |            |
 | Writing error handling code properly                                                                                   | Kamil Śliwak              | Kamil Śliwak      |            |
-| Architektura Chematiki                                                                                                 | Kamil Śliwak              |                  |            |
-| Docker: wprowadzenie                                                                                                          | Kamil Śliwak              | Paweł Kisielewicz |            |
+| Architektura Chematiki                                                                                                 | Kamil Śliwak              |                   |            |
+| Docker: wprowadzenie                                                                                                   | Kamil Śliwak              | Paweł Kisielewicz |            |
 | Kontener: proces czy maszyna wirtualna?                                                                                | Kamil Śliwak              | Kamil Śliwak      |            |
 | Części składowe Kubernetes: nodes, services, deployments                                                               | Kamil Śliwak              | Kamil Śliwak      |            |
 | Powtarzalny deployment za pomocą Ansible                                                                               | Kamil Śliwak              | Kamil Śliwak      |            |
