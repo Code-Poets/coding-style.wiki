@@ -19,6 +19,7 @@
 | Obsługa błędów w praktyce                                                                                              | Kamil Śliwak              |                   |            |
 | Miktotranzakcje na blockchainie: Bitcoin Lightning Network, Raiden, Plasma i pomysły na batch transactions w Golemie   | Kamil Śliwak              | Kamil Śliwak      |            |
 | Nieliniowe alternatywy dla blockchainów: tangle (Iota) i block-lattice (Rai blocks/Nano)                               | Kamil Śliwak              | Kamil Śliwak      |            |
+| Zabezpieczanie transmisji danych: SSL, HTTPS i czy twoja drukarka zna twoje hasła.                                     | Kamil Śliwak              | Kamil Śliwak      |            |
 | Django: modele                                                                                                         | Karol Beker               |                   |            |
 | Django: middleware                                                                                                     | Karol Beker               |                   |            |
 | Django: widoki klasowe                                                                                                 | Karol Beker               |                   |            |
