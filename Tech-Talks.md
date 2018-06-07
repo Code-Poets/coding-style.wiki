@@ -10,13 +10,13 @@
 | Ethereum / Smart Contract                                                                                              | Karol Beker               |                   |            |
 | Typowanie statyczne w Pythonie                                                                                         | Piotrek Dybowski          |                   |            | KŚ
 | Architektura Concenta                                                                                                  | Paweł Kisielewicz         |                   |            |
-| Writing error handling code properly                                                                                   | Kamil Śliwak              | Kamil Śliwak      |            |
 | Architektura Chematiki                                                                                                 | Kamil Śliwak              |                   |            |
 | Docker: wprowadzenie                                                                                                   | Kamil Śliwak              | Paweł Kisielewicz |            |
 | Kontener: proces czy maszyna wirtualna?                                                                                | Kamil Śliwak              | Kamil Śliwak      |            |
 | Części składowe Kubernetes: nodes, services, deployments                                                               | Kamil Śliwak              | Kamil Śliwak      |            |
 | Powtarzalny deployment za pomocą Ansible                                                                               | Kamil Śliwak              | Kamil Śliwak      |            |
 | Design by Contract i asercje                                                                                           | Kamil Śliwak              | Kamil Śliwak      |            |
+| Obsługa błędów w praktyce                                                                                              | Kamil Śliwak              |                   |            |
 | Miktotranzakcje na blockchainie: Bitcoin Lightning Network, Raiden, Plasma i pomysły na batch transactions w Golemie   | Kamil Śliwak              | Kamil Śliwak      |            |
 | Nieliniowe alternatywy dla blockchainów: tangle (Iota) i block-lattice (Rai blocks/Nano)                               | Kamil Śliwak              | Kamil Śliwak      |            |
 | Django: modele                                                                                                         | Karol Beker               |                   |            |
