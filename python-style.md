@@ -238,6 +238,9 @@ W przypadkach, które nie są sprecyzowane poniżej stosujemy się do [PEP8](htt
 
 ### Zasady pisania poprawnego kodu
 
+#### Funkcje
+- _#TODO: rozbudować_
+
 #### Asercje
 
 - Dokumentujemy swoje założenia co do wartości zmiennych, na których polegamy za pomocą `assert`.
