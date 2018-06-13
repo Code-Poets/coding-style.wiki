@@ -7,21 +7,21 @@
 |------------------------------------------------------------------------------------------------------------------------|---------------------------|-------------------|------------|----------------|
 | Mockowanie część druga (mocking gotchas)                                                                                                 | Piotrek Dybowski          | Piotrek Dybowski  |  07.06.2018          |
 | Propertiesy, dekoratory i ich testowanie                                                                                                 | Piotrek Dybowski          | Piotrek Dybowski  |  14.06.2018 (?)          |
-| BlockChain / BitCoin                                                                                                   | Piotrek Dybowski          | Jakub Czachura    |            | PD (bardzo)
-| Ethereum / Smart Contract                                                                                              | Karol Beker               |                   |            | PD, RW
+| BlockChain / BitCoin                                                                                                   | Piotrek Dybowski          | Jakub Czachura    |            | PD (bardzo), KB
+| Ethereum / Smart Contract                                                                                              | Karol Beker               |                   |            | PD, RW, KB
 | Typowanie statyczne w Pythonie                                                                                         | Piotrek Dybowski          |                   |            | KŚ
 | Architektura Concenta                                                                                                  | Paweł Kisielewicz         |                   |            | PD
-| Architektura Chematiki                                                                                                 | Kamil Śliwak              |                   |            | RW
-| Docker: wprowadzenie                                                                                                   | Kamil Śliwak              | Paweł Kisielewicz |            | PD, RW
-| Kontener: proces czy maszyna wirtualna?                                                                                | Kamil Śliwak              | Kamil Śliwak      |            | PD, RW
-| Części składowe Kubernetes: nodes, services, deployments                                                               | Kamil Śliwak              | Kamil Śliwak      |            | PD, RW
-| Powtarzalny deployment za pomocą Ansible                                                                               | Kamil Śliwak              | Kamil Śliwak      |            | PD, RW
-| Design by Contract i asercje                                                                                           | Kamil Śliwak              | Kamil Śliwak      |            | PD
-| Obsługa błędów w praktyce                                                                                              | Kamil Śliwak              |                   |            | PD
-| Mikrotranzakcje na blockchainie: Bitcoin Lightning Network, Raiden, Plasma i pomysły na batch transactions w Golemie   | Kamil Śliwak              | Kamil Śliwak      |            | PD (bardzo), RW
-| Nieliniowe alternatywy dla blockchainów: tangle (Iota) i block-lattice (Rai blocks/Nano)                               | Kamil Śliwak              | Kamil Śliwak      |            | PD (bardzo), RW
-| Zabezpieczanie transmisji danych: SSL, HTTPS i czy twoja drukarka zna twoje hasła.                                     | Kamil Śliwak              | Kamil Śliwak      |            | PD (bardzo), RW
-| Django: modele                                                                                                         | Karol Beker               |                   |            | PD
-| Django: middleware                                                                                                     | Karol Beker               |                   |            | PD
-| Django: widoki klasowe                                                                                                 | Karol Beker               |                   |            | PD
-| Django: system_checki                                                                                                  | Karol Beker               |                   |            | PD
+| Architektura Chematiki                                                                                                 | Kamil Śliwak              |                   |            | RW, KB
+| Docker: wprowadzenie                                                                                                   | Kamil Śliwak              | Paweł Kisielewicz |            | PD, RW, KB
+| Kontener: proces czy maszyna wirtualna?                                                                                | Kamil Śliwak              | Kamil Śliwak      |            | PD, RW, KB
+| Części składowe Kubernetes: nodes, services, deployments                                                               | Kamil Śliwak              | Kamil Śliwak      |            | PD, RW, KB
+| Powtarzalny deployment za pomocą Ansible                                                                               | Kamil Śliwak              | Kamil Śliwak      |            | PD, RW, KB
+| Design by Contract i asercje                                                                                           | Kamil Śliwak              | Kamil Śliwak      |            | PD, KB
+| Obsługa błędów w praktyce                                                                                              | Kamil Śliwak              |                   |            | PD, KB
+| Mikrotranzakcje na blockchainie: Bitcoin Lightning Network, Raiden, Plasma i pomysły na batch transactions w Golemie   | Kamil Śliwak              | Kamil Śliwak      |            | PD (bardzo), RW, KB
+| Nieliniowe alternatywy dla blockchainów: tangle (Iota) i block-lattice (Rai blocks/Nano)                               | Kamil Śliwak              | Kamil Śliwak      |            | PD (bardzo), RW, KB
+| Zabezpieczanie transmisji danych: SSL, HTTPS i czy twoja drukarka zna twoje hasła.                                     | Kamil Śliwak              | Kamil Śliwak      |            | PD (bardzo), RW, KB
+| Django: modele                                                                                                         | Karol Beker               |                   |            | PD, KB (bardzo)
+| Django: middleware                                                                                                     | Karol Beker               |                   |            | PD, KB (bardzo)
+| Django: widoki klasowe                                                                                                 | Karol Beker               |                   |            | PD, KB (bardzo)
+| Django: system_checki                                                                                                  | Karol Beker               |                   |            | PD, KB (bardzo)
