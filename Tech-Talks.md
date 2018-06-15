@@ -5,8 +5,8 @@
 ## Propozycje tematów
 | Temat                                                                                                                  | Zaproponowane przez       | Poprowadzi        | Kiedy      | Zainteresowani |
 |------------------------------------------------------------------------------------------------------------------------|---------------------------|-------------------|------------|----------------|
-| Mockowanie część druga (mocking gotchas)                                                                                                 | Piotrek Dybowski          | Piotrek Dybowski  |  07.06.2018          |
-| Propertiesy, dekoratory i ich testowanie                                                                                                 | Piotrek Dybowski          | Piotrek Dybowski  |  21.06.2018           |
+| Mockowanie część druga (mocking gotchas)                                                                               | Piotrek Dybowski          | Piotrek Dybowski  | 07.06.2018 |
+| Propertiesy, dekoratory i ich testowanie                                                                               | Piotrek Dybowski          | Piotrek Dybowski  | 21.06.2018 |
 | BlockChain / BitCoin                                                                                                   | Piotrek Dybowski          | Jakub Czachura    |            | PD (bardzo), KB
 | Ethereum / Smart Contract                                                                                              | Karol Beker               |                   |            | PD, RW, KB
 | Typowanie statyczne w Pythonie                                                                                         | Piotrek Dybowski          |                   |            | KŚ
