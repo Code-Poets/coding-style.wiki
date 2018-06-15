@@ -25,3 +25,4 @@
 | Django: middleware                                                                                                     | Karol Beker               |                   |            | PD, KB (bardzo)
 | Django: widoki klasowe                                                                                                 | Karol Beker               |                   |            | PD, KB (bardzo)
 | Django: system_checki                                                                                                  | Karol Beker               |                   |            | PD, KB (bardzo)
+| Git: rebase i merge workflow                                                                                           | Kamil Śliwak              | Kamil Śliwak      |            |
