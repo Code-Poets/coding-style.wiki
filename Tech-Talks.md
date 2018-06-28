@@ -1,6 +1,8 @@
 * [TECH TALK 1 WPROWADZENIE DO TESTÓW](TECH-TALK-1---WPROWADZENIE-DO-TESTÓW)
 * [TECH TALK 2 TEST DRIVEN DEVELOPMENT](TECH-TALK-2---TEST-DRIVEN-DEVELOPMENT)
 * [TECH TALK 3 MOCKOWANIE](TECH-TALK-3---MOCKOWANIE)
+* TECH TALK 4
+* [TECH TALK 5 BITCOIN I ETHEREUM: PODSTAWY I PORÓWNANIE](TECH-TALK-5---BITCOIN-I-ETHEREUM-PODSTAWY-I-POROWNANIE)
 
 ## Propozycje tematów
 | Temat                                                                                                                  | Zaproponowane przez       | Poprowadzi        | Kiedy      | Zainteresowani |
