@@ -59,6 +59,16 @@
 - [CPython documentation](https://docs.python.org/dev/)
 - [In Python, what is the purpose of `__slots__` and what are the cases one should avoid this?](https://stackoverflow.com/questions/472000/usage-of-slots/28059785#28059785)
 
+##### asyncio & sockets
+- [Socket programming HOWTO](https://docs.python.org/3/howto/sockets.html)
+- (General, Optional) [Concurrency is not paralellism](https://vimeo.com/49718712)
+- [AsyncIO for the Working Python Developer](https://hackernoon.com/asyncio-for-the-working-python-developer-5c468e6e2e8e)
+- (Optional) [Introduction to `asyncio`](https://www.blog.pythonlibrary.org/2016/07/26/python-3-an-intro-to-asyncio/)
+- [`asyncio` TCP client & server example](https://asyncio.readthedocs.io/en/latest/tcp_echo.html)
+- [Unit Testing AsyncIO code](https://blog.miguelgrinberg.com/post/unit-testing-asyncio-code)
+- [`pytest-asyncio`](https://pypi.org/project/pytest-asyncio/)
+- [`pytest-asyncio` examples](https://github.com/pytest-dev/pytest-asyncio/blob/master/tests/test_simple.py)
+
 ### Linux and deployment
 #### Linux
 - [Myths about /dev/urandom](https://www.2uo.de/myths-about-urandom/)
