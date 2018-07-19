@@ -3,6 +3,7 @@
 * [TECH TALK 3 MOCKOWANIE](TECH-TALK-3---MOCKOWANIE)
 * TECH TALK 4
 * [TECH TALK 5 BITCOIN I ETHEREUM: PODSTAWY I PORÓWNANIE](TECH-TALK-5---BITCOIN-I-ETHEREUM-PODSTAWY-I-POROWNANIE)
+* [TECH TALK 6 ADRESY I TRANSAKCJE W BITCOINIE I ETHEREUM](TECH-TALK-6---ADRESY-I-TRANSAKCJE-W-BITCOINIE-I-ETHEREUM)
 
 ## Propozycje tematów
 | Temat                                                                                                                  | Zaproponowane przez       | Poprowadzi        | Kiedy      | Zainteresowani |
@@ -10,6 +11,8 @@
 | Mockowanie część druga (mocking gotchas)                                                                               | Piotrek Dybowski          | Piotrek Dybowski  | 2018-06-07 |
 | Propertiesy, dekoratory i ich testowanie                                                                               | Piotrek Dybowski          | Piotrek Dybowski  | 2018-06-21 |
 | Bitcoin i Ethereum: podstawy i porównanie                                                                              | Kamil Śliwak              | Kamil Śliwak      | 2018-06-28 |
+| Adresy i transakcje w Bitcoinie i Ethereum                                                                             | Kamil Śliwak              | Kamil Śliwak      | 2018-07-19 |
+| Portfele i giełdy kryptowalutowe                                                                                       | Kamil Śliwak              | Kamil Śliwak      | 2018-08-02 |
 | BlockChain / BitCoin                                                                                                   | Piotrek Dybowski          | Jakub Czachura    |            | PD (bardzo), KB
 | Ethereum / Smart Contract                                                                                              | Karol Beker               |                   |            | PD, RW, KB
 | Typowanie statyczne w Pythonie                                                                                         | Piotrek Dybowski          |                   |            | KŚ
