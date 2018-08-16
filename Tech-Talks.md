@@ -18,7 +18,7 @@
 | Typowanie statyczne w Pythonie                                                                                         | Piotrek Dybowski          |                   |            | KŚ
 | Architektura Concenta                                                                                                  | Paweł Kisielewicz         |                   |            | PD
 | Architektura Chematiki                                                                                                 | Kamil Śliwak              |                   |            | RW, KB
-| Docker: wprowadzenie                                                                                                   | Kamil Śliwak              | Paweł Kisielewicz |            | PD, RW, KB
+| Docker: wprowadzenie                                                                                                   | Kamil Śliwak              |                   |            | PD, RW, KB
 | Kontener: proces czy maszyna wirtualna?                                                                                | Kamil Śliwak              | Kamil Śliwak      |            | PD, RW, KB
 | Części składowe Kubernetes: nodes, services, deployments                                                               | Kamil Śliwak              | Kamil Śliwak      |            | PD, RW, KB
 | Powtarzalny deployment za pomocą Ansible                                                                               | Kamil Śliwak              | Kamil Śliwak      |            | PD, RW, KB
@@ -33,3 +33,4 @@
 | Django: system_checki                                                                                                  | Karol Beker               |                   |            | PD, KB (bardzo)
 | Git: rebase i merge workflow                                                                                           | Kamil Śliwak              | Kamil Śliwak      |            |
 | HTTP/2                                                                                                                 | Kamil Śliwak              | Remigiusz Zamiara |            |
+| Bazy danych: transakcje, blokady                                                                                                                 | Paweł Kisielewicz         | Paweł Kisielewicz |            |
