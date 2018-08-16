@@ -33,4 +33,4 @@
 | Django: system_checki                                                                                                  | Karol Beker               |                   |            | PD, KB (bardzo)
 | Git: rebase i merge workflow                                                                                           | Kamil Śliwak              | Kamil Śliwak      |            |
 | HTTP/2                                                                                                                 | Kamil Śliwak              | Remigiusz Zamiara |            |
-| Bazy danych: transakcje, blokady                                                                                                                 | Paweł Kisielewicz         | Paweł Kisielewicz |            |
+| Bazy danych: transakcje, blokady                                                                                                                 | Paweł Kisielewicz         | Paweł Kisielewicz | 30.08      |
