@@ -16,7 +16,7 @@
 | Bazy danych: transakcje, blokady                                                                                                                 | Paweł Kisielewicz         | Paweł Kisielewicz | _2018-08-30_ |
 | BlockChain / BitCoin                                                                                                   | Piotrek Dybowski          | Jakub Czachura    |            | PD (bardzo), KB
 | Ethereum / Smart Contract                                                                                              | Karol Beker               |                   |            | PD, RW, KB
-| Typowanie statyczne w Pythonie                                                                                         | Piotrek Dybowski          |                   |            | KŚ
+| Typowanie statyczne w Pythonie                                                                                         | Piotrek Dybowski          |                   |            | KŚ, PK
 | Architektura Concenta                                                                                                  | Paweł Kisielewicz         |                   |            | PD
 | Architektura Chematiki                                                                                                 | Kamil Śliwak              |                   |            | RW, KB
 | Docker: wprowadzenie                                                                                                   | Kamil Śliwak              |                   |            | PD, RW, KB
@@ -24,13 +24,13 @@
 | Części składowe Kubernetes: nodes, services, deployments                                                               | Kamil Śliwak              | Kamil Śliwak      |            | PD, RW, KB
 | Powtarzalny deployment za pomocą Ansible                                                                               | Kamil Śliwak              | Kamil Śliwak      |            | PD, RW, KB
 | Design by Contract i asercje                                                                                           | Kamil Śliwak              | Kamil Śliwak      |            | PD, KB
-| Obsługa błędów w praktyce                                                                                              | Kamil Śliwak              |                   |            | PD, KB
+| Obsługa błędów w praktyce                                                                                              | Kamil Śliwak              |                   |            | PD, KB, PK
 | Mikrotranzakcje na blockchainie: Bitcoin Lightning Network, Raiden, Plasma i pomysły na batch transactions w Golemie   | Kamil Śliwak              | Kamil Śliwak      |            | PD (bardzo), RW, KB
 | Nieliniowe alternatywy dla blockchainów: tangle (Iota) i block-lattice (Rai blocks/Nano)                               | Kamil Śliwak              | Kamil Śliwak      |            | PD (bardzo), RW, KB
-| Zabezpieczanie transmisji danych: SSL, HTTPS i czy twoja drukarka zna twoje hasła.                                     | Kamil Śliwak              | Kamil Śliwak      |            | PD (bardzo), RW, KB
+| Zabezpieczanie transmisji danych: SSL, HTTPS i czy twoja drukarka zna twoje hasła.                                     | Kamil Śliwak              | Kamil Śliwak      |            | PD (bardzo), RW, KB, PK
 | Django: modele                                                                                                         | Karol Beker               |                   |            | PD, KB (bardzo)
 | Django: middleware                                                                                                     | Karol Beker               |                   |            | PD, KB (bardzo)
 | Django: widoki klasowe                                                                                                 | Karol Beker               |                   |            | PD, KB (bardzo)
 | Django: system_checki                                                                                                  | Karol Beker               |                   |            | PD, KB (bardzo)
-| Git: rebase i merge workflow                                                                                           | Kamil Śliwak              | Kamil Śliwak      |            |
+| Git: rebase i merge workflow                                                                                           | Kamil Śliwak              | Kamil Śliwak      |            | PK
 | HTTP/2                                                                                                                 | Kamil Śliwak              | Remigiusz Zamiara |            |
