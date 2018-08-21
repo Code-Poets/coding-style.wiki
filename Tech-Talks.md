@@ -12,9 +12,8 @@
 | Propertiesy, dekoratory i ich testowanie                                                                               | Piotrek Dybowski          | Piotrek Dybowski  | 2018-06-21 |
 | Bitcoin i Ethereum: podstawy i porównanie                                                                              | Kamil Śliwak              | Kamil Śliwak      | 2018-06-28 |
 | Adresy i transakcje w Bitcoinie i Ethereum                                                                             | Kamil Śliwak              | Kamil Śliwak      | 2018-07-19 |
-| Portfele i giełdy kryptowalutowe                                                                                       
+| Portfele i giełdy kryptowalutowe| Kamil Śliwak              | Kamil Śliwak      |            |                                                                                       
 | Bazy danych: transakcje, blokady                                                                                                                 | Paweł Kisielewicz         | Paweł Kisielewicz | _2018-08-30_ |
-| Kamil Śliwak              | Kamil Śliwak      |            |
 | BlockChain / BitCoin                                                                                                   | Piotrek Dybowski          | Jakub Czachura    |            | PD (bardzo), KB
 | Ethereum / Smart Contract                                                                                              | Karol Beker               |                   |            | PD, RW, KB
 | Typowanie statyczne w Pythonie                                                                                         | Piotrek Dybowski          |                   |            | KŚ
