@@ -14,7 +14,7 @@
 | Adresy i transakcje w Bitcoinie i Ethereum                                                                             | Kamil Śliwak              | Kamil Śliwak      | 2018-07-19 |
 | Portfele i giełdy kryptowalutowe                                                                                       | Kamil Śliwak              | Kamil Śliwak      |            |                |
 | Linux 101                                                                                                              | Michal Piasecki           | Michal Piasecki   | 2018-08-30 | KP, JS, KM, PA, KD
-| Bazy danych: transakcje, blokady                                                                                       | Paweł Kisielewicz         | Paweł Kisielewicz |            |
+| Bazy danych: transakcje, blokady                                                                                       | Paweł Kisielewicz         | Paweł Kisielewicz | 2018-09-06 |
 | BlockChain / BitCoin                                                                                                   | Piotrek Dybowski          | Jakub Czachura    |            | PD (bardzo), KB, MP
 | Ethereum / Smart Contract                                                                                              | Karol Beker               |                   |            | PD, RW, KB, MP
 | Typowanie statyczne w Pythonie                                                                                         | Piotrek Dybowski          |                   |            | KŚ, PK, MP
