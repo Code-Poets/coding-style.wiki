@@ -15,6 +15,7 @@
 | Portfele i giełdy kryptowalutowe                                                                                       | Kamil Śliwak              | Kamil Śliwak      |            |                |
 | Linux 101                                                                                                              | Michal Piasecki           | Michal Piasecki   | 2018-08-30 | KP, JS, KM, PA, KD
 | Bazy danych: transakcje, blokady                                                                                       | Paweł Kisielewicz         | Paweł Kisielewicz | 2018-09-06 |
+| Linux 102                                                                                                              | Michal Piasecki           | Michal Piasecki   | 2018-09-13 |
 | BlockChain / BitCoin                                                                                                   | Piotrek Dybowski          | Jakub Czachura    |            | PD (bardzo), KB, MP
 | Ethereum / Smart Contract                                                                                              | Karol Beker               |                   |            | PD, RW, KB, MP
 | Typowanie statyczne w Pythonie                                                                                         | Piotrek Dybowski          |                   |            | KŚ, PK, MP
