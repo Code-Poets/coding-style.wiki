@@ -13,16 +13,19 @@ Transakcję można rozpocząć na 2 sposoby:
 
 _Transakcja jako dekorator:_
 
+```python
 from django.db import transaction
 
-**@transaction.atomic**
+@transaction.atomic
 def viewfunc(request):
     # This code executes inside a transaction.
     do_stuff()
+```
 
 **Transakcja jako context manager:**
 
 
+```python
 from django.db import transaction
 
 def viewfunc(request):
@@ -32,6 +35,6 @@ def viewfunc(request):
     **with transaction.atomic():**
         # This code executes inside a transaction.
         do_more_stuff()
-
+```
 
 
