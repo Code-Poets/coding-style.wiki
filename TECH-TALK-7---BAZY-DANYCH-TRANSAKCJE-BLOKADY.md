@@ -1,3 +1,4 @@
+## Wprowadzenie
 
 **Autocommit** – domyślne zachowanie django. 	Każde zapytanie jest automatycznie commitowane do bazy danych
 
@@ -5,9 +6,9 @@
 
 Typowy sposób rozwiązywania konfliktów w django to zamykanie każdego widoku w transakcje. W tym celu należy ustawić ATOMIC_REQUESTS na True. Sposób działania transakcji:
 
-1. Widok/blok został wykonany bez błędów- django zatwierdza (commituje) transakcję i wszystkie zawarte 
+* Widok/blok został wykonany bez błędów- django zatwierdza (commituje) transakcję i wszystkie zawarte 
 
-2. Widok/blok podczas wykonywania rzucił exception- django anuluje transakcję i *cofa wszystkie zmiany wprowadzane do bazy danych (rollback). Uwaga na łapanie wyjątków w transakcjach
+* Widok/blok podczas wykonywania rzucił exception- django anuluje transakcję i *cofa wszystkie zmiany wprowadzane do bazy danych (rollback). Uwaga na łapanie wyjątków w transakcjach
 
 Transakcję można rozpocząć na 2 sposoby:  
 
