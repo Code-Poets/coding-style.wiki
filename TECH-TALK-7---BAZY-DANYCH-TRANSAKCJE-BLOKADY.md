@@ -32,10 +32,13 @@ def viewfunc(request):
     # This code executes in autocommit mode (Django's default).
     do_stuff()
 
-    **with transaction.atomic():**
+    with transaction.atomic():
         # This code executes inside a transaction.
         do_more_stuff()
 ```
+Domyślnie rozpoczynana jest transakcja dla bazy **default**. W przypadku większej liczby baz w projekcie należy określić, dla której z nich ma być rozpoczęta transakcja:
+* transaction.atomic**()** - rozpoczęcie transakcji dla bazy **default**
+* transaction.atomic**(using='my_base')** - rozpoczęcie transakcji dla bazy **my_base**
 
 ## Savepoints
 
