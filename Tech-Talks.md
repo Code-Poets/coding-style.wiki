@@ -4,6 +4,7 @@
 * TECH TALK 4
 * [TECH TALK 5 BITCOIN I ETHEREUM: PODSTAWY I PORÓWNANIE](TECH-TALK-5---BITCOIN-I-ETHEREUM-PODSTAWY-I-POROWNANIE)
 * [TECH TALK 6 ADRESY I TRANSAKCJE W BITCOINIE I ETHEREUM](TECH-TALK-6---ADRESY-I-TRANSAKCJE-W-BITCOINIE-I-ETHEREUM)
+* [TECH TALK 7 BAZY DANYCH: TRANSAKCJE, BLOKADY](TECH-TALK-7---BAZY-DANYCH:-TRANSAKCJE,-BLOKADY)
 
 ## Propozycje tematów
 | Temat                                                                                                                  | Zaproponowane przez       | Poprowadzi        | Kiedy      | Zainteresowani |
