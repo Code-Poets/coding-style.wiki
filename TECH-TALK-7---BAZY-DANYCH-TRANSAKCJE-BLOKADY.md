@@ -120,7 +120,7 @@ with transaction.atomic():  # Outer atomic, start a new transaction
 * w przypadku błedu wycofaj zmiany – rollback
 Przykładowo: wysłanie HTTP, task celery. Lepiej wysłać tylko w przypadku sukcesu (on_commit) niż w transakcji ryzykując rollback i wycofywanie zmian. Rollback prawdopodobnie byłby trudniejszy implementacyjnie, a czasami może być niemożliwy
 
-
-
-
+## Deadlocks - zakleszczenia
+* Zakleszczenia występują, gry dwie lub więcej transakcji blokują się nawzajem. Np. Transakcja A zakłada locka na wiersz ‘1’, w tym samym czasie transakcja B zakłada locka na wiersz ‘2’. Następnie transakcja A próbuje założyć locka na ‘2’, ale nie może i czeka na B, a B próbuje założyć lock na `1` i czeka na A.
+* PostgreSQL rozpoznaje takie sytuacje i rozwiązuje je anulując jedną z transakcji (trudno przewidzieć którą, można przyjąć że jest to losowo)
 
