@@ -112,7 +112,7 @@ with transaction.atomic():  # Outer atomic, start a new transaction
 ```
 
 * Funkcje on_commit są wywoływane w kolejności, w jakiej były rejestrowane
-* Są wywoływane PO transakcji, nie są częścią transakcji. Błędy w funkcjach on_commit nie powodują rollback transakcji
+* Są wywoływane **PO** transakcji, **nie są częścią** transakcji. Błędy w funkcjach on_commit nie powodują rollback transakcji
 * TestCase izoluje każdy test jako osobną transakcję i wywołuje rollback po każdym teście (nawet pozytywnym, w celu zapewnienia izolacji). Żadna transakcja nie jest commitowana, przez co w testach dziedziczących po TestCase funkcje on_commit nigdy nie będą wywoływane. Do testowania resultatów on_commit należy użyć funkcji TransactionTestCase
 
 **on_commit** vs **rollback** – generalnie lepiej stosować konstrukcję: 
