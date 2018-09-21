@@ -120,3 +120,7 @@ with transaction.atomic():  # Outer atomic, start a new transaction
 * w przypadku błedu wycofaj zmiany – rollback
 Przykładowo: wysłanie HTTP, task celery. Lepiej wysłać tylko w przypadku sukcesu (on_commit) niż w transakcji ryzykując rollback i wycofywanie zmian. Rollback prawdopodobnie byłby trudniejszy implementacyjnie, a czasami może być niemożliwy
 
+
+
+
+
