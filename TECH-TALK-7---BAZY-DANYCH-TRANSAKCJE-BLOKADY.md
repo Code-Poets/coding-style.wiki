@@ -83,3 +83,31 @@ select_for_update(**nowait**=False, **skip_locked**=False)
 
 **Select_for_update, delete** (funkcje czekające na zwolnienie blokady) przy restarcie (po zwolnieniu blokady przez inny proces) wywołują jeszcze raz WHERE (SQL) i sprawdza, czy warunek filtrowania nadal jest spełniony. Jeżeli rekord został zmieniony i warunek WHERE nie jest już spełniony opełniony rekord nie jest pobierany i blokowany
 
+## on_commit()
+
+```python
+from django.db import IntegrityError, transaction
+
+with transaction.atomic():  # Outer atomic, start a new transaction
+    transaction.on_commit(foo)
+
+    with transaction.atomic():  # Inner atomic block, create a savepoint
+        transaction.on_commit(bar)
+
+# foo() and then bar() will be called when leaving the outermost block
+```
+
+```python
+with transaction.atomic():  # Outer atomic, start a new transaction
+    transaction.on_commit(foo)
+
+    try:
+        with transaction.atomic():  # Inner atomic block, create a savepoint
+            transaction.on_commit(bar)
+            raise SomeError()  # Raising an exception - abort the savepoint
+    except SomeError:
+        pass
+
+# foo() will be called, but not bar()
+```
+
