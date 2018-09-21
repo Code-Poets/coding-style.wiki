@@ -44,3 +44,28 @@ def viewfunc(request):
 * Używane tylko w porzypadku transakcji, w domyślnym trybie autocommit nie mają sensu
 * Użycie zagnieżdżonego bloku atomowego powoduje stworzenie savepointu na jego początku. 
 * Wg dokumentacji django, lepiej korzystać z savepointów poprzez korzystanie z bloków atomowych niż tworzenie ich bezpośrednio w kodzie
+
+## Zagnieżdżanie bloków atomowych
+
+```python
+from django.db import IntegrityError, transaction
+
+@transaction.atomic
+def viewfunc(request):
+    create_parent()
+    try:
+        with transaction.atomic():
+            generate_relationships()
+    except IntegrityError:
+        handle_exception()
+add_children()
+```
+**W tle django wykonuje:**
+* otwarcie transakcji przy wejściu do bloku atomowego
+* tworzy savepoint przy wejściu do wewnętrznego bloku
+* zwalnia savepoint lub rollback przy wyjściu z wewnętrznego bloku. Jeżeli poprawnie, całość wykonana „tak jakby nie było savepoint”
+* commit lub rollback całej, zewnętrznej transakcji
+
+**TransactionManagementError** – rzucany przy próbie wywołań zapytań na bazie danych, gdy baza „uszkodzona” (przed rollback). 
+W przykładzie handle_exception jest wywoływane już po rollback, baza jest „naprawiona”
+
