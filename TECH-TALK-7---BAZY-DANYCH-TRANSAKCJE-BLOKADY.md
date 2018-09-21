@@ -11,7 +11,7 @@ Typowy sposób rozwiązywania konfliktów w django to zamykanie każdego widoku 
 
 Transakcję można rozpocząć na 2 sposoby:  
 
-_Transakcja jako dekorator:_
+**Transakcja jako dekorator:**
 
 ```python
 from django.db import transaction
@@ -37,4 +37,10 @@ def viewfunc(request):
         do_more_stuff()
 ```
 
+## Savepoints
 
+* Savepoint to marker miejsca w kodzie oznaczający miejsce, do którego w przypadku błędów wykonywany jest rollback. Można dzięki temu określić punkt, „mówiąc – do tego miejsca wszystko jest ok”. Rollback wykonywany jest tylko do tego miejsca, zamiast całej transakcji
+* Są obsługiwane przez SQLite, PostgreSQL, Oracle, and MySQL
+* Używane tylko w porzypadku transakcji, w domyślnym trybie autocommit nie mają sensu
+* Użycie zagnieżdżonego bloku atomowego powoduje stworzenie savepointu na jego początku. 
+* Wg dokumentacji django, lepiej korzystać z savepointów poprzez korzystanie z bloków atomowych niż tworzenie ich bezpośrednio w kodzie
