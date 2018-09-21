@@ -74,10 +74,12 @@ W przykładzie handle_exception jest wywoływane już po rollback, baza jest „
 entries = Entry.objects.**select_for_update()**.filter(author=request.user)
 Blokuje wszystkie zwracane rekordy **do końca transakcji**. Tylko zapytania od procesu, który założył blokadę są realizowane przez bazę danych.
 
-select_for_update(**nowait**=False, **skip_locked**=False)
-**nowait** = True – gdy wiersz zablokowany przez inną transakcję zgłasza błąd
-**nowait** = False – gdy wiersz zablokowany przez inną transakcję czeka
-**skip_locked** = True – pomija zablokowane wiersze
 
-Select_for_update, delete (funkcje czekające na zwolnienie blokady) przy restarcie (po zwolnieniu blokady przez inny proces) wywołują jeszcze raz WHERE (SQL) i sprawdza, czy warunek filtrowania nadal jest spełniony. Jeżeli rekord został zmieniony i warunek WHERE nie jest już spełniony opełniony rekord nie jest pobierany i blokowany
+select_for_update(**nowait**=False, **skip_locked**=False)
+* **nowait** = True – gdy wiersz zablokowany przez inną transakcję zgłasza błąd
+* **nowait** = False – gdy wiersz zablokowany przez inną transakcję czeka
+* **skip_locked** = True – pomija zablokowane wiersze
+
+
+**Select_for_update, delete** (funkcje czekające na zwolnienie blokady) przy restarcie (po zwolnieniu blokady przez inny proces) wywołują jeszcze raz WHERE (SQL) i sprawdza, czy warunek filtrowania nadal jest spełniony. Jeżeli rekord został zmieniony i warunek WHERE nie jest już spełniony opełniony rekord nie jest pobierany i blokowany
 
