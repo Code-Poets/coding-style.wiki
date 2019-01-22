@@ -1,0 +1,1 @@
+link do [prezentacji](https://docs.google.com/presentation/d/1yiNttQsitPpN8nzycWqfDsmi1yE1gZABwXDnxtGBqKc/edit#slide=id.p)
