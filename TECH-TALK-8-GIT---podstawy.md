@@ -6,7 +6,7 @@
 # What is Git?
 Distributed version control system with staging areas, local branching, multiple workflows and much more! :)
 
-#Get Git Going
+# Get Git Going
 ## `git init` -> new repo
 
 ## `git clone` -> existing repo
