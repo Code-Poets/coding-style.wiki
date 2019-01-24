@@ -149,6 +149,9 @@ Autospec-a można używać z opcją `spec_set=True`, która działa jak opisano 
 ## Dobre rady
 Podsumowując - w testach najlepiej korzystać z opcji `create_autospec` z flagą `spec_set=True`. Sprawia to, że nasz mock jest najsztywniej związany ze specyfikacją prawdziwego obiektu, dzięki czemu zmiany w jego imlementacji (np. dodanie obowiązkowego parametru w mockowanej metodzie) uszkodzą testy i będziemy mogli je poprawić  (zamiast otrzymywać tzw. "false positive").
 
+więcej:
+[screencasty z techtalków](https://drive.google.com/drive/u/0/folders/1J_nTf1-ynvFf5vnnS2h-VaiPBn3H3Mux)
+
 żródła:
 
 [Wstęp do mockowania](https://code.tutsplus.com/tutorials/introduction-to-mocking-in-python--cms-30370)
