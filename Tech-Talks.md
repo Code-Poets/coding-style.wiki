@@ -11,4 +11,4 @@
 przeniesione do [spreeadsheet](https://docs.google.com/spreadsheets/d/1z9KA-ORZzr2f9oaVys5U3dlk6jyNUmQMbm1dZbQuUyY/edit#gid=0)-a
 
 ## Terminarz 
-przeniesiony do spreeadsheet](https://docs.google.com/spreadsheets/d/1BNuJ716TE7aT3xGHdWiq3aUeZ51ZIYTdOX8HUiu35aE/edit#gid=0)-a
+przeniesiony do [spreeadsheet](https://docs.google.com/spreadsheets/d/1BNuJ716TE7aT3xGHdWiq3aUeZ51ZIYTdOX8HUiu35aE/edit#gid=0)-a
