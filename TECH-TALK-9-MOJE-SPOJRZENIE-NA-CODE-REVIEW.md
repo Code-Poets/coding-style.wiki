@@ -99,3 +99,5 @@ Gorąco zachęcam do przeczytania serii artykułów o robieniu review jak człow
 [Part One](https://mtlynch.io/human-code-reviews-1/)
 [Part Two](https://mtlynch.io/human-code-reviews-2/)
  
+### Video
+[https://drive.google.com/drive/u/0/folders/1CrgTN09Q0uEKqls-IuO7_kWvF6bzc2Pa](https://drive.google.com/drive/u/0/folders/1CrgTN09Q0uEKqls-IuO7_kWvF6bzc2Pa)
